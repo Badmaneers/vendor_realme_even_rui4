@@ -1925,7 +1925,6 @@ PRODUCT_PACKAGES += \
     libpqframework \
     libpqparamparser \
     libpqpconfig \
-    librgbwlightsensor \
     libsimaka \
     libsimlock \
     libsimmelock \
@@ -2193,14 +2192,16 @@ PRODUCT_PACKAGES += \
     libfeatureiodrv_mem \
     libforkexecwrap \
     libheichal \
-    libhwm-oplus \
+    libhwm-oplus-odm-1.0 \
+    libSensorSave \
+    libhfmanager \
+    libhfmanagerwrapper \
     libicd_decoder \
     libifcutils_mtk \
     libimageio \
     libimageio_plat_drv \
     libimageio_plat_pipe \
     libkmsetkey \
-    libksensor \
     libmfllcore \
     libmipc \
     libmmagent \
