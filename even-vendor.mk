@@ -1977,6 +1977,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-V2-ndk \
     vendor.mediatek.hardware.pq_aidl-V4-ndk \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
+    vendor.oplus.hardware.displaypanelfeature-V1-ndk_vendor \
     vendor.mediatek.hardware.pq@2.0 \
     vendor.oplus.hardware.olc@2.0 \
     libHEVCdec_sa.ca7.android \
