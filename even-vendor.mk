@@ -1759,7 +1759,6 @@ PRODUCT_PACKAGES += \
     libem_support_jni \
     vendor.oplus.hardware.cameraextension@1.0 \
     arm.graphics-V1-ndk_platform \
-    android.hardware.sensors-V2-ndk \
     arm.graphics-V5-ndk \
     arm.mali.platform-V2-ndk \
     libGLES_mali \
@@ -1962,8 +1961,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkradioex.sim-V2-ndk \
     vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk \
     vendor.mediatek.hardware.mtkradioex.voice-V1-ndk \
-    vendor.oplus.hardware.appradioaidl-V1-ndk \
-    vendor.oplus.hardware.radio-V2-ndk \
     vendor.oplus.hardware.radio.satellite.rsmc-V1-ndk \
     vendor.oplus.hardware.radio.satellite.zb-V2-ndk \
     libvcodecdrv_header_stub \
@@ -1982,7 +1979,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mms@1.4 \
     vendor.mediatek.hardware.mms@1.5 \
     vendor.mediatek.hardware.mms@1.6 \
-    vendor.mediatek.hardware.netdagent@1.0 \
     vendor.mediatek.hardware.nvram@1.0 \
     vendor.mediatek.hardware.nvram@1.1 \
     vendor.mediatek.hardware.power@1.1 \
@@ -2086,11 +2082,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl \
-    android.hardware.camera.common-V1-ndk \
-    android.hardware.camera.common-V2-ndk \
-    android.hardware.camera.device-V3-ndk \
-    android.hardware.camera.metadata-V3-ndk \
-    android.hardware.camera.provider-V3-ndk \
     libchromanr \
     libmtkcam.atmseventmgr \
     libmtkcam_hal_aidl_common \
@@ -2335,7 +2326,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
     vendor.mediatek.hardware.clientapi@1.0 \
-    android.hardware.graphics.composer3-V3-ndk \
     vendor.mediatek.hardware.composer_ext-V1-ndk \
     vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.dmc@1.0 \
@@ -2346,18 +2336,13 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.engineermode@1.2 \
     vendor.mediatek.hardware.engineermode@1.3 \
     vendor.mediatek.hardware.gpuserv-V2-ndk \
-    vendor.mediatek.hardware.lbs@1.0 \
-    vendor.mediatek.hardware.log@1.0 \
     vendor.mediatek.hardware.mmagent-V1-ndk \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
-    vendor.mediatek.hardware.mtkradioex@2.0 \
-    vendor.mediatek.hardware.mtkradioex@3.0 \
     vendor.mediatek.hardware.videotelephony@1.0_vendor \
     vendor.oplus.hardware.radio-V1-ndk_platform_vendor \
     libneuron_graph_delegate.mtk \
     vendor.oplus.hardware.camera.slogan@1.0 \
-    vendor.oplus.hardware.displaypanelfeature-V1-ndk \
     vendor.oplus.hardware.displaypanelfeature@1.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     libmxmafa \
