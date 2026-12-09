@@ -2082,9 +2082,26 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors@2.X-subhal-mediatek \
     hwcomposer.mt6768 \
     sensors.mt6768 \
-    vendor.mediatek.hardware.camera.bgservice@1.1-impl \
-    vendor.mediatek.hardware.camera.isphal@1.0-impl \
-    vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
+    vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
+    vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
+    vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
+    vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl \
+    android.hardware.camera.common-V1-ndk \
+    android.hardware.camera.common-V2-ndk \
+    android.hardware.camera.device-V3-ndk \
+    android.hardware.camera.metadata-V3-ndk \
+    android.hardware.camera.provider-V3-ndk \
+    libchromanr \
+    libmtkcam.atmseventmgr \
+    libmtkcam_hal_aidl_common \
+    libmtkcam_hal_aidl_device \
+    libmtkcam_hal_aidl_provider \
+    libmtkcam_hal_aidl_utils \
+    libmtkisp_metadata_v3 \
+    vendor.mediatek.hardware.camera.atms-V1-ndk \
+    vendor.mediatek.hardware.camera.bgservice-V1-ndk \
+    vendor.mediatek.hardware.camera.isphal-V1-ndk \
+    vendor.mediatek.hardware.camera.postproc-V1-ndk \
     imx386_mipi_raw_IdxMgr \
     imx386_mipi_raw_tuning \
     imx398_mipi_raw_IdxMgr \
@@ -2314,13 +2331,7 @@ PRODUCT_PACKAGES += \
     miami_sp2507_IdxMgr \
     miami_sp2507_tuning \
     libmtkcam_streaminfo_plugin-p1stt \
-    vendor.mediatek.hardware.camera.atms@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.1 \
-    vendor.mediatek.hardware.camera.ccap@1.0 \
     vendor.mediatek.hardware.camera.frhandler@1.0 \
-    vendor.mediatek.hardware.camera.isphal@1.0 \
-    vendor.mediatek.hardware.camera.lomoeffect@1.0 \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
     vendor.mediatek.hardware.clientapi@1.0 \
