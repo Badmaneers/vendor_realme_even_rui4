@@ -2194,6 +2194,7 @@ PRODUCT_PACKAGES += \
     libmnl-mtk \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
+    vendor.mediatek.hardware.netdagent-V1-ndk \
     libmtkcam.eventcallback \
     libmtkcam.featurepipe.capture \
     libmtkcam.featurepipe.streaming \
